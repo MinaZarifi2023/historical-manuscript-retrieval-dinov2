@@ -1,0 +1,9 @@
+numpy
+pandas
+pillow
+requests
+opencv-python-headless
+scikit-learn
+torch
+transformers
+matplotlib
